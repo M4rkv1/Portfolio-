@@ -414,6 +414,7 @@ main {
   }
 
   nav {
+    max-width: fit-content;
     display: none;
   }
 
