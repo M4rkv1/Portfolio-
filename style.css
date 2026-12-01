@@ -372,7 +372,8 @@ main {
 }
 .footer {
   grid-area: footer;
-  display: flex;
+  display: flex-end;
+  justify-content: end;
   flex-direction: column;
   justify-content: center;
   align-items: center;
