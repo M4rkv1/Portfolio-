@@ -400,7 +400,7 @@ main {
   margin: 0;
 }
 
-@media (max-width: 450px) {
+@media (max-width: 300px) {
   body {
     grid-template-columns: 1fr;
     grid-template-areas:
