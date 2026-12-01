@@ -160,6 +160,11 @@ main {
   color: #333;
 }
 
+.quote{
+  border-left: 1px var(--board) solid;
+  color: black;
+  padding: 5ps;
+}
 .cards {
   display: flex;
   flex-direction: row;
